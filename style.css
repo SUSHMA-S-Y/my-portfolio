@@ -1,0 +1,476 @@
+/* 🛠️ Modern Human-Authored Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* 🎨 Hand-Crafted Engineering Color Palette */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0b0f19;
+    color: #f1f5f9;
+    line-height: 1.6;
+    letter-spacing: -0.2px;
+    overflow-x: hidden;
+}
+
+/* 🧭 Clean, Fixed Engineering Navigation */
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 6%;
+    background-color: rgba(11, 15, 25, 0.9);
+    border-bottom: 1px solid #1e293b;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.logo-area {
+    display: flex;
+    flex-direction: column;
+}
+
+nav h2 {
+    color: #f8fafc;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.nav-dept {
+    font-size: 12px;
+    color: #6366f1; /* Electric Indigo Accent */
+    font-weight: 600;
+    margin-top: 1px;
+    letter-spacing: 0.2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+
+nav a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #f8fafc;
+}
+
+/* 📦 Semantic Layout Containers */
+section {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 120px 24px 60px;
+}
+
+section h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 32px;
+    letter-spacing: -0.5px;
+}
+
+/* ⚡ Hero Styling */
+.home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.home h2 {
+    font-size: 64px;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    color: #f8fafc;
+    margin-bottom: 5px;
+}
+
+.home p.subtitle {
+    font-size: 15px;
+    color: #94a3b8;
+    max-width: 550px;
+    font-weight: 400;
+}
+
+.home button {
+    margin-top: 32px;
+    padding: 12px 28px;
+    border: 1px solid #6366f1;
+    border-radius: 6px;
+    background: #6366f1;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.home button:hover {
+    background: #4f46e5;
+    border-color: #4f46e5;
+    transform: translateY(-1px);
+}
+
+/* 🃏 Structural Developer Cards */
+.card {
+    background: #111827;
+    padding: 32px;
+    border-radius: 8px;
+    border: 1px solid #1e293b;
+}
+
+/* About Layout */
+#about p {
+    font-size: 17px;
+    color: #cbd5e1;
+    max-width: 780px;
+}
+
+.languages-box {
+    margin-top: 24px;
+    border-top: 1px solid #1e293b;
+    padding-top: 16px;
+}
+
+.languages-box h3 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #6366f1;
+    margin-bottom: 4px;
+}
+
+.languages-box p {
+    font-size: 15px !important;
+    color: #94a3b8 !important;
+}
+
+/* 🏫 Professional Clean Timeline Layout */
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.timeline-item h3 {
+    color: #f8fafc;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.timeline-item .meta {
+    font-size: 14px;
+    color: #6366f1;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.timeline-item .grade {
+    font-size: 15px;
+    color: #94a3b8;
+}
+
+.timeline-item strong {
+    color: #cbd5e1;
+}
+
+/* 🏷️ Solid Tech Pill Tags */
+.skills-container {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills-container span {
+    padding: 8px 16px;
+    background: #1e293b;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.15s ease;
+}
+
+.skills-container span:hover {
+    border-color: #6366f1;
+    color: #f8fafc;
+}
+
+/* 🛠️ Modern Industrial Grids */
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.exp-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 24px !important;
+}
+
+.badge {
+    align-self: flex-start;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.badge.internship {
+    background: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.badge.certificate {
+    background: rgba(245, 158, 11, 0.1);
+    color: #f59e0b;
+    border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+.exp-card h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    line-height: 1.3;
+}
+
+.exp-card .company {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.exp-card .date {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+/* 🚀 Clean Project Boards */
+.projects-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.project-card {
+    background: #111827;
+    border: 1px solid #1e293b;
+    padding: 32px;
+    border-radius: 8px;
+    transition: border-color 0.2s ease;
+}
+
+.project-card:hover {
+    border-color: #334155;
+}
+
+.project-card h3 {
+    color: #f8fafc;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+}
+
+.tech-stack {
+    font-size: 13px;
+    color: #6366f1;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.project-desc {
+    font-size: 15px;
+    color: #cbd5e1;
+    margin-bottom: 16px;
+}
+
+.project-card ul {
+    list-style-type: square;
+    padding-left: 20px;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+.project-card li {
+    margin-bottom: 6px;
+}
+
+/* ✉️ Functional Contact Footer */
+footer {
+    width: 100%;
+    background-color: #090d16;
+    border-top: 1px solid #1e293b;
+    padding: 80px 24px;
+    margin-top: 60px;
+}
+
+.footer-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.footer-container h2 {
+    font-size: 28px;
+    color: #f1f5f9;
+    margin-bottom: 8px;
+}
+
+.contact-sub {
+    color: #94a3b8;
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+
+.contact-grid {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-item .label {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #6366f1;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+.contact-item .value {
+    font-size: 18px;
+    color: #f8fafc;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.contact-item .value:hover {
+    color: #818cf8;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 20px;
+    border-top: 1px solid #1e293b;
+    padding-top: 24px;
+    margin-bottom: 20px;
+}
+
+.footer-socials a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.footer-socials a:hover {
+    color: #f8fafc;
+}
+
+.copyright {
+    font-size: 13px;
+    color: #475569;
+}
+
+/* 📱 Responsive Engineering Controls */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        padding: 16px 20px;
+        gap: 12px;
+    }
+
+    .logo-area {
+        text-align: center;
+    }
+
+    nav ul {
+        gap: 16px;
+    }
+
+    section {
+        padding: 160px 20px 40px;
+    }
+
+    .home {
+        min-height: auto;
+        padding-top: 120px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .home h1 {
+        font-size: 44px;
+    }
+
+    .home p.subtitle {
+        font-size: 17px;
+    }
+    
+    .contact-grid {
+        gap: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav h2 {
+        font-size: 20px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .home h1 {
+        font-size: 36px;
+    }
+
+    .home button {
+        width: 100%;
+    }
+    
+    .contact-item .value {
+        font-size: 16px;
+    }
+}
